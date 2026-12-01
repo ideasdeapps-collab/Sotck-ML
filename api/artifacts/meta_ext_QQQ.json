@@ -1,11 +1,11 @@
 {
   "ticker": "QQQ",
   "model": "XGBoost-extended (RTH+AH+PM)",
-  "trained_at": "2026-11-27T20:19:01.303820Z",
-  "last_close": 638.12,
-  "last_date": "2026-11-24",
-  "mu_daily": 0.00038692671131848426,
-  "sigma_daily": 0.014785686401716182,
+  "trained_at": "2026-12-01T00:33:04.412501Z",
+  "last_close": 633.95,
+  "last_date": "2026-11-25",
+  "mu_daily": 0.0004033635507650837,
+  "sigma_daily": 0.014791265270587094,
   "feature_cols": [
     "sma_ratio_5",
     "sma_ratio_10",
@@ -24,19 +24,19 @@
     "ah_pm_align",
     "ext_range"
   ],
-  "ext_importance": 0.4567,
+  "ext_importance": 0.4824,
   "metrics": {
-    "mae": 0.012295918469074853,
-    "r2": -0.12553482693948714,
+    "mae": 0.012374534887126117,
+    "r2": -0.13417787632774725,
     "directional_accuracy": 0.5208333333333334
   },
   "last_ext_features": {
-    "ah_return": 0.002026001030673646,
-    "ah_volume_ratio": 0.04062493624644896,
-    "pm_return": -0.014579778689913806,
-    "pm_volume_ratio": 0.07754870608214494,
-    "overnight_gap": -0.016779255086299353,
-    "ah_pm_align": -1.0,
-    "ext_range": 0.019435524759168637
+    "ah_return": -0.00480687081485659,
+    "ah_volume_ratio": 0.07231241395334,
+    "pm_return": -0.017493157447517116,
+    "pm_volume_ratio": 0.0727955993454433,
+    "overnight_gap": -0.03349526810577558,
+    "ah_pm_align": 1.0,
+    "ext_range": 0.03524415470444432
   }
 }
