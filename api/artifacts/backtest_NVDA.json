@@ -1,857 +1,857 @@
 {
   "ticker": "NVDA",
-  "generated_at": "2026-12-01T00:04:27.435909Z",
+  "generated_at": "2026-12-02T08:36:32.059743Z",
   "test_days": 120,
   "refit_every": 20,
   "metrics": {
-    "mae_logret": 0.032779,
-    "rmse_logret": 0.0525,
-    "mape_price": 0.0336,
-    "directional_accuracy": 0.4917,
-    "strategy_total_return": -0.1645,
-    "buyhold_total_return": -0.2787,
-    "strategy_sharpe": -0.667
+    "mae_logret": 0.033333,
+    "rmse_logret": 0.052443,
+    "mape_price": 0.0342,
+    "directional_accuracy": 0.4583,
+    "strategy_total_return": -0.1884,
+    "buyhold_total_return": -0.2183,
+    "strategy_sharpe": -0.772
   },
   "series": [
     {
-      "date": "2026-06-08",
-      "predicted": 207.2365,
-      "actual": 208.19,
-      "strategy_equity": 1.0,
-      "buyhold_equity": 0.9978
-    },
-    {
-      "date": "2026-06-09",
-      "predicted": 207.1181,
-      "actual": 200.42,
-      "strategy_equity": 1.0,
-      "buyhold_equity": 0.9606
-    },
-    {
       "date": "2026-06-10",
-      "predicted": 206.4176,
+      "predicted": 206.1708,
       "actual": 204.87,
       "strategy_equity": 1.0222,
-      "buyhold_equity": 0.9819
+      "buyhold_equity": 1.0222
     },
     {
       "date": "2026-06-11",
-      "predicted": 201.2892,
+      "predicted": 200.8871,
       "actual": 205.19,
       "strategy_equity": 1.0222,
-      "buyhold_equity": 0.9835
+      "buyhold_equity": 1.0238
     },
     {
       "date": "2026-06-12",
-      "predicted": 204.8365,
+      "predicted": 204.3634,
       "actual": 212.45,
       "strategy_equity": 1.0222,
-      "buyhold_equity": 1.0183
+      "buyhold_equity": 1.06
     },
     {
       "date": "2026-06-15",
-      "predicted": 214.347,
+      "predicted": 215.1475,
       "actual": 207.41,
       "strategy_equity": 0.998,
-      "buyhold_equity": 0.9941
+      "buyhold_equity": 1.0349
     },
     {
       "date": "2026-06-16",
-      "predicted": 205.5804,
+      "predicted": 205.7549,
       "actual": 204.65,
       "strategy_equity": 0.998,
-      "buyhold_equity": 0.9809
-    },
-    {
-      "date": "2026-06-17",
-      "predicted": 203.5439,
-      "actual": 210.69,
-      "strategy_equity": 0.998,
-      "buyhold_equity": 1.0098
-    },
-    {
-      "date": "2026-06-18",
-      "predicted": 209.1871,
-      "actual": 208.65,
-      "strategy_equity": 0.998,
-      "buyhold_equity": 1.0
-    },
-    {
-      "date": "2026-06-22",
-      "predicted": 207.1898,
-      "actual": 200.04,
-      "strategy_equity": 0.998,
-      "buyhold_equity": 0.9588
-    },
-    {
-      "date": "2026-06-23",
-      "predicted": 200.6251,
-      "actual": 199.0,
-      "strategy_equity": 0.9928,
-      "buyhold_equity": 0.9538
-    },
-    {
-      "date": "2026-06-24",
-      "predicted": 197.1998,
-      "actual": 195.74,
-      "strategy_equity": 0.9928,
-      "buyhold_equity": 0.9382
-    },
-    {
-      "date": "2026-06-25",
-      "predicted": 197.174,
-      "actual": 192.53,
-      "strategy_equity": 0.9765,
-      "buyhold_equity": 0.9228
-    },
-    {
-      "date": "2026-06-26",
-      "predicted": 195.5372,
-      "actual": 194.97,
-      "strategy_equity": 0.9889,
-      "buyhold_equity": 0.9345
-    },
-    {
-      "date": "2026-06-29",
-      "predicted": 195.575,
-      "actual": 200.09,
-      "strategy_equity": 1.0148,
-      "buyhold_equity": 0.959
-    },
-    {
-      "date": "2026-06-30",
-      "predicted": 197.8392,
-      "actual": 197.58,
-      "strategy_equity": 1.0148,
-      "buyhold_equity": 0.947
-    },
-    {
-      "date": "2026-07-01",
-      "predicted": 196.3354,
-      "actual": 194.83,
-      "strategy_equity": 1.0148,
-      "buyhold_equity": 0.9338
-    },
-    {
-      "date": "2026-07-02",
-      "predicted": 194.4742,
-      "actual": 195.55,
-      "strategy_equity": 1.0148,
-      "buyhold_equity": 0.9373
-    },
-    {
-      "date": "2026-07-06",
-      "predicted": 192.3678,
-      "actual": 196.93,
-      "strategy_equity": 1.0148,
-      "buyhold_equity": 0.9439
-    },
-    {
-      "date": "2026-07-07",
-      "predicted": 198.1477,
-      "actual": 204.12,
-      "strategy_equity": 1.0519,
-      "buyhold_equity": 0.9783
-    },
-    {
-      "date": "2026-07-08",
-      "predicted": 205.2139,
-      "actual": 202.78,
-      "strategy_equity": 1.045,
-      "buyhold_equity": 0.9719
-    },
-    {
-      "date": "2026-07-09",
-      "predicted": 204.3246,
-      "actual": 210.96,
-      "strategy_equity": 1.0871,
-      "buyhold_equity": 1.0111
-    },
-    {
-      "date": "2026-07-10",
-      "predicted": 213.5064,
-      "actual": 203.53,
-      "strategy_equity": 1.0488,
-      "buyhold_equity": 0.9755
-    },
-    {
-      "date": "2026-07-13",
-      "predicted": 202.5514,
-      "actual": 211.8,
-      "strategy_equity": 1.0488,
-      "buyhold_equity": 1.0151
-    },
-    {
-      "date": "2026-07-14",
-      "predicted": 209.401,
-      "actual": 212.5,
-      "strategy_equity": 1.0488,
-      "buyhold_equity": 1.0185
-    },
-    {
-      "date": "2026-07-15",
-      "predicted": 213.2712,
-      "actual": 207.4,
-      "strategy_equity": 1.0237,
-      "buyhold_equity": 0.9941
-    },
-    {
-      "date": "2026-07-16",
-      "predicted": 206.2944,
-      "actual": 202.81,
-      "strategy_equity": 1.0237,
-      "buyhold_equity": 0.9721
-    },
-    {
-      "date": "2026-07-17",
-      "predicted": 202.1156,
-      "actual": 203.28,
-      "strategy_equity": 1.0237,
-      "buyhold_equity": 0.9743
-    },
-    {
-      "date": "2026-07-20",
-      "predicted": 204.6298,
-      "actual": 207.29,
-      "strategy_equity": 1.0439,
-      "buyhold_equity": 0.9935
-    },
-    {
-      "date": "2026-07-21",
-      "predicted": 209.1828,
-      "actual": 212.06,
-      "strategy_equity": 1.0679,
-      "buyhold_equity": 1.0164
-    },
-    {
-      "date": "2026-07-22",
-      "predicted": 211.6196,
-      "actual": 208.76,
-      "strategy_equity": 1.0679,
-      "buyhold_equity": 1.0006
-    },
-    {
-      "date": "2026-07-23",
-      "predicted": 209.5995,
-      "actual": 206.84,
-      "strategy_equity": 1.0581,
-      "buyhold_equity": 0.9914
-    },
-    {
-      "date": "2026-07-24",
-      "predicted": 205.5179,
-      "actual": 196.51,
-      "strategy_equity": 1.0581,
-      "buyhold_equity": 0.9419
-    },
-    {
-      "date": "2026-07-27",
-      "predicted": 197.9414,
-      "actual": 197.01,
-      "strategy_equity": 1.0608,
-      "buyhold_equity": 0.9443
-    },
-    {
-      "date": "2026-07-28",
-      "predicted": 199.2049,
-      "actual": 190.01,
-      "strategy_equity": 1.0231,
-      "buyhold_equity": 0.9107
-    },
-    {
-      "date": "2026-07-29",
-      "predicted": 189.3412,
-      "actual": 195.04,
-      "strategy_equity": 1.0231,
-      "buyhold_equity": 0.9348
-    },
-    {
-      "date": "2026-07-30",
-      "predicted": 195.6647,
-      "actual": 200.75,
-      "strategy_equity": 1.053,
-      "buyhold_equity": 0.9622
-    },
-    {
-      "date": "2026-07-31",
-      "predicted": 197.5353,
-      "actual": 206.64,
-      "strategy_equity": 1.053,
-      "buyhold_equity": 0.9904
-    },
-    {
-      "date": "2026-08-03",
-      "predicted": 205.8206,
-      "actual": 211.94,
-      "strategy_equity": 1.053,
-      "buyhold_equity": 1.0158
-    },
-    {
-      "date": "2026-08-04",
-      "predicted": 209.8563,
-      "actual": 219.22,
-      "strategy_equity": 1.053,
-      "buyhold_equity": 1.0507
-    },
-    {
-      "date": "2026-08-05",
-      "predicted": 220.963,
-      "actual": 218.99,
-      "strategy_equity": 1.0519,
-      "buyhold_equity": 1.0496
-    },
-    {
-      "date": "2026-08-06",
-      "predicted": 220.6735,
-      "actual": 223.96,
-      "strategy_equity": 1.0758,
-      "buyhold_equity": 1.0734
-    },
-    {
-      "date": "2026-08-07",
-      "predicted": 224.9487,
-      "actual": 217.55,
-      "strategy_equity": 1.045,
-      "buyhold_equity": 1.0427
-    },
-    {
-      "date": "2026-08-10",
-      "predicted": 217.4484,
-      "actual": 217.5,
-      "strategy_equity": 1.045,
-      "buyhold_equity": 1.0425
-    },
-    {
-      "date": "2026-08-11",
-      "predicted": 218.5051,
-      "actual": 224.09,
-      "strategy_equity": 1.0767,
-      "buyhold_equity": 1.0741
-    },
-    {
-      "date": "2026-08-12",
-      "predicted": 222.6541,
-      "actual": 225.3,
-      "strategy_equity": 1.0767,
-      "buyhold_equity": 1.0799
-    },
-    {
-      "date": "2026-08-13",
-      "predicted": 224.5292,
-      "actual": 225.16,
-      "strategy_equity": 1.0767,
-      "buyhold_equity": 1.0792
-    },
-    {
-      "date": "2026-08-14",
-      "predicted": 227.6139,
-      "actual": 225.01,
-      "strategy_equity": 1.0759,
-      "buyhold_equity": 1.0785
-    },
-    {
-      "date": "2026-08-17",
-      "predicted": 224.8304,
-      "actual": 219.74,
-      "strategy_equity": 1.0759,
-      "buyhold_equity": 1.0532
-    },
-    {
-      "date": "2026-08-18",
-      "predicted": 219.289,
-      "actual": 217.56,
-      "strategy_equity": 1.0759,
-      "buyhold_equity": 1.0428
-    },
-    {
-      "date": "2026-08-19",
-      "predicted": 217.5214,
-      "actual": 216.85,
-      "strategy_equity": 1.0759,
-      "buyhold_equity": 1.0394
-    },
-    {
-      "date": "2026-08-20",
-      "predicted": 219.3631,
-      "actual": 214.72,
-      "strategy_equity": 1.0654,
-      "buyhold_equity": 1.0291
-    },
-    {
-      "date": "2026-08-21",
-      "predicted": 212.5009,
-      "actual": 208.48,
-      "strategy_equity": 1.0654,
-      "buyhold_equity": 0.9992
-    },
-    {
-      "date": "2026-08-24",
-      "predicted": 210.1488,
-      "actual": 213.05,
-      "strategy_equity": 1.0887,
       "buyhold_equity": 1.0211
     },
     {
-      "date": "2026-08-25",
-      "predicted": 213.459,
-      "actual": 209.66,
-      "strategy_equity": 1.0714,
-      "buyhold_equity": 1.0049
+      "date": "2026-06-17",
+      "predicted": 203.1523,
+      "actual": 210.69,
+      "strategy_equity": 0.998,
+      "buyhold_equity": 1.0512
     },
     {
-      "date": "2026-08-26",
-      "predicted": 212.9742,
-      "actual": 227.98,
-      "strategy_equity": 1.165,
+      "date": "2026-06-18",
+      "predicted": 210.0972,
+      "actual": 208.65,
+      "strategy_equity": 0.998,
+      "buyhold_equity": 1.0411
+    },
+    {
+      "date": "2026-06-22",
+      "predicted": 207.7921,
+      "actual": 200.04,
+      "strategy_equity": 0.998,
+      "buyhold_equity": 0.9981
+    },
+    {
+      "date": "2026-06-23",
+      "predicted": 200.7277,
+      "actual": 199.0,
+      "strategy_equity": 0.9928,
+      "buyhold_equity": 0.9929
+    },
+    {
+      "date": "2026-06-24",
+      "predicted": 197.1242,
+      "actual": 195.74,
+      "strategy_equity": 0.9928,
+      "buyhold_equity": 0.9766
+    },
+    {
+      "date": "2026-06-25",
+      "predicted": 197.0635,
+      "actual": 192.53,
+      "strategy_equity": 0.9765,
+      "buyhold_equity": 0.9606
+    },
+    {
+      "date": "2026-06-26",
+      "predicted": 194.5045,
+      "actual": 194.97,
+      "strategy_equity": 0.9889,
+      "buyhold_equity": 0.9728
+    },
+    {
+      "date": "2026-06-29",
+      "predicted": 195.4034,
+      "actual": 200.09,
+      "strategy_equity": 1.0148,
+      "buyhold_equity": 0.9984
+    },
+    {
+      "date": "2026-06-30",
+      "predicted": 197.6436,
+      "actual": 197.58,
+      "strategy_equity": 1.0148,
+      "buyhold_equity": 0.9858
+    },
+    {
+      "date": "2026-07-01",
+      "predicted": 196.5881,
+      "actual": 194.83,
+      "strategy_equity": 1.0148,
+      "buyhold_equity": 0.9721
+    },
+    {
+      "date": "2026-07-02",
+      "predicted": 193.5461,
+      "actual": 195.55,
+      "strategy_equity": 1.0148,
+      "buyhold_equity": 0.9757
+    },
+    {
+      "date": "2026-07-06",
+      "predicted": 191.5536,
+      "actual": 196.93,
+      "strategy_equity": 1.0148,
+      "buyhold_equity": 0.9826
+    },
+    {
+      "date": "2026-07-07",
+      "predicted": 198.4404,
+      "actual": 204.12,
+      "strategy_equity": 1.0519,
+      "buyhold_equity": 1.0185
+    },
+    {
+      "date": "2026-07-08",
+      "predicted": 203.5604,
+      "actual": 202.78,
+      "strategy_equity": 1.0519,
+      "buyhold_equity": 1.0118
+    },
+    {
+      "date": "2026-07-09",
+      "predicted": 203.6592,
+      "actual": 210.96,
+      "strategy_equity": 1.0943,
+      "buyhold_equity": 1.0526
+    },
+    {
+      "date": "2026-07-10",
+      "predicted": 212.6392,
+      "actual": 203.53,
+      "strategy_equity": 1.0558,
+      "buyhold_equity": 1.0155
+    },
+    {
+      "date": "2026-07-13",
+      "predicted": 203.4076,
+      "actual": 211.8,
+      "strategy_equity": 1.0558,
+      "buyhold_equity": 1.0568
+    },
+    {
+      "date": "2026-07-14",
+      "predicted": 209.4033,
+      "actual": 212.5,
+      "strategy_equity": 1.0558,
+      "buyhold_equity": 1.0603
+    },
+    {
+      "date": "2026-07-15",
+      "predicted": 213.1994,
+      "actual": 207.4,
+      "strategy_equity": 1.0304,
+      "buyhold_equity": 1.0348
+    },
+    {
+      "date": "2026-07-16",
+      "predicted": 206.7867,
+      "actual": 202.81,
+      "strategy_equity": 1.0304,
+      "buyhold_equity": 1.0119
+    },
+    {
+      "date": "2026-07-17",
+      "predicted": 202.1444,
+      "actual": 203.28,
+      "strategy_equity": 1.0304,
+      "buyhold_equity": 1.0143
+    },
+    {
+      "date": "2026-07-20",
+      "predicted": 205.1323,
+      "actual": 207.29,
+      "strategy_equity": 1.0508,
+      "buyhold_equity": 1.0343
+    },
+    {
+      "date": "2026-07-21",
+      "predicted": 209.2854,
+      "actual": 212.06,
+      "strategy_equity": 1.0749,
+      "buyhold_equity": 1.0581
+    },
+    {
+      "date": "2026-07-22",
+      "predicted": 211.8645,
+      "actual": 208.76,
+      "strategy_equity": 1.0749,
+      "buyhold_equity": 1.0416
+    },
+    {
+      "date": "2026-07-23",
+      "predicted": 209.9625,
+      "actual": 206.84,
+      "strategy_equity": 1.0651,
+      "buyhold_equity": 1.032
+    },
+    {
+      "date": "2026-07-24",
+      "predicted": 205.9477,
+      "actual": 196.51,
+      "strategy_equity": 1.0651,
+      "buyhold_equity": 0.9805
+    },
+    {
+      "date": "2026-07-27",
+      "predicted": 197.232,
+      "actual": 197.01,
+      "strategy_equity": 1.0678,
+      "buyhold_equity": 0.983
+    },
+    {
+      "date": "2026-07-28",
+      "predicted": 198.7823,
+      "actual": 190.01,
+      "strategy_equity": 1.0298,
+      "buyhold_equity": 0.9481
+    },
+    {
+      "date": "2026-07-29",
+      "predicted": 189.366,
+      "actual": 195.04,
+      "strategy_equity": 1.0298,
+      "buyhold_equity": 0.9732
+    },
+    {
+      "date": "2026-07-30",
+      "predicted": 195.1695,
+      "actual": 200.75,
+      "strategy_equity": 1.06,
+      "buyhold_equity": 1.0016
+    },
+    {
+      "date": "2026-07-31",
+      "predicted": 198.1098,
+      "actual": 206.64,
+      "strategy_equity": 1.06,
+      "buyhold_equity": 1.031
+    },
+    {
+      "date": "2026-08-03",
+      "predicted": 205.9057,
+      "actual": 211.94,
+      "strategy_equity": 1.06,
+      "buyhold_equity": 1.0575
+    },
+    {
+      "date": "2026-08-04",
+      "predicted": 209.4121,
+      "actual": 219.22,
+      "strategy_equity": 1.06,
+      "buyhold_equity": 1.0938
+    },
+    {
+      "date": "2026-08-05",
+      "predicted": 217.3071,
+      "actual": 218.99,
+      "strategy_equity": 1.06,
       "buyhold_equity": 1.0927
     },
     {
-      "date": "2026-08-27",
-      "predicted": 227.2524,
+      "date": "2026-08-06",
+      "predicted": 218.5952,
+      "actual": 223.96,
+      "strategy_equity": 1.06,
+      "buyhold_equity": 1.1175
+    },
+    {
+      "date": "2026-08-07",
+      "predicted": 225.5993,
       "actual": 217.55,
-      "strategy_equity": 1.165,
-      "buyhold_equity": 1.0427
+      "strategy_equity": 1.0296,
+      "buyhold_equity": 1.0855
+    },
+    {
+      "date": "2026-08-10",
+      "predicted": 217.158,
+      "actual": 217.5,
+      "strategy_equity": 1.0296,
+      "buyhold_equity": 1.0852
+    },
+    {
+      "date": "2026-08-11",
+      "predicted": 218.3006,
+      "actual": 224.09,
+      "strategy_equity": 1.0608,
+      "buyhold_equity": 1.1181
+    },
+    {
+      "date": "2026-08-12",
+      "predicted": 222.7789,
+      "actual": 225.3,
+      "strategy_equity": 1.0608,
+      "buyhold_equity": 1.1241
+    },
+    {
+      "date": "2026-08-13",
+      "predicted": 224.7196,
+      "actual": 225.16,
+      "strategy_equity": 1.0608,
+      "buyhold_equity": 1.1234
+    },
+    {
+      "date": "2026-08-14",
+      "predicted": 227.2209,
+      "actual": 225.01,
+      "strategy_equity": 1.0601,
+      "buyhold_equity": 1.1227
+    },
+    {
+      "date": "2026-08-17",
+      "predicted": 225.8297,
+      "actual": 219.74,
+      "strategy_equity": 1.0353,
+      "buyhold_equity": 1.0964
+    },
+    {
+      "date": "2026-08-18",
+      "predicted": 219.7949,
+      "actual": 217.56,
+      "strategy_equity": 1.025,
+      "buyhold_equity": 1.0855
+    },
+    {
+      "date": "2026-08-19",
+      "predicted": 217.9132,
+      "actual": 216.85,
+      "strategy_equity": 1.0217,
+      "buyhold_equity": 1.082
+    },
+    {
+      "date": "2026-08-20",
+      "predicted": 219.5749,
+      "actual": 214.72,
+      "strategy_equity": 1.0116,
+      "buyhold_equity": 1.0714
+    },
+    {
+      "date": "2026-08-21",
+      "predicted": 212.3947,
+      "actual": 208.48,
+      "strategy_equity": 1.0116,
+      "buyhold_equity": 1.0402
+    },
+    {
+      "date": "2026-08-24",
+      "predicted": 210.1292,
+      "actual": 213.05,
+      "strategy_equity": 1.0338,
+      "buyhold_equity": 1.063
+    },
+    {
+      "date": "2026-08-25",
+      "predicted": 213.8721,
+      "actual": 209.66,
+      "strategy_equity": 1.0174,
+      "buyhold_equity": 1.0461
+    },
+    {
+      "date": "2026-08-26",
+      "predicted": 213.956,
+      "actual": 227.98,
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.1375
+    },
+    {
+      "date": "2026-08-27",
+      "predicted": 227.5714,
+      "actual": 217.55,
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.0855
     },
     {
       "date": "2026-08-28",
-      "predicted": 216.5292,
+      "predicted": 215.5613,
       "actual": 220.78,
-      "strategy_equity": 1.165,
-      "buyhold_equity": 1.0582
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.1016
     },
     {
       "date": "2026-08-31",
-      "predicted": 217.5182,
+      "predicted": 216.9658,
       "actual": 217.44,
-      "strategy_equity": 1.165,
-      "buyhold_equity": 1.0422
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.0849
     },
     {
       "date": "2026-09-01",
-      "predicted": 211.8135,
+      "predicted": 211.2455,
       "actual": 224.41,
-      "strategy_equity": 1.165,
-      "buyhold_equity": 1.0756
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.1197
     },
     {
       "date": "2026-09-02",
-      "predicted": 224.0777,
+      "predicted": 222.4158,
       "actual": 228.45,
-      "strategy_equity": 1.165,
-      "buyhold_equity": 1.0949
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.1399
     },
     {
       "date": "2026-09-03",
-      "predicted": 228.7277,
+      "predicted": 227.2318,
       "actual": 230.36,
-      "strategy_equity": 1.1748,
-      "buyhold_equity": 1.1041
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.1494
     },
     {
       "date": "2026-09-04",
-      "predicted": 228.0068,
+      "predicted": 229.247,
       "actual": 225.73,
-      "strategy_equity": 1.1748,
-      "buyhold_equity": 1.0819
+      "strategy_equity": 1.1063,
+      "buyhold_equity": 1.1263
     },
     {
       "date": "2026-09-08",
-      "predicted": 224.9159,
+      "predicted": 225.8222,
       "actual": 223.67,
-      "strategy_equity": 1.1748,
-      "buyhold_equity": 1.072
+      "strategy_equity": 1.0962,
+      "buyhold_equity": 1.116
     },
     {
       "date": "2026-09-09",
-      "predicted": 225.1637,
+      "predicted": 225.5483,
       "actual": 218.36,
-      "strategy_equity": 1.1469,
-      "buyhold_equity": 1.0466
+      "strategy_equity": 1.0701,
+      "buyhold_equity": 1.0895
     },
     {
       "date": "2026-09-10",
-      "predicted": 218.6702,
+      "predicted": 218.7646,
       "actual": 218.29,
-      "strategy_equity": 1.1465,
-      "buyhold_equity": 1.0463
+      "strategy_equity": 1.0698,
+      "buyhold_equity": 1.0892
     },
     {
       "date": "2026-09-11",
-      "predicted": 215.6645,
+      "predicted": 215.3711,
       "actual": 210.96,
-      "strategy_equity": 1.1465,
-      "buyhold_equity": 1.0111
+      "strategy_equity": 1.0698,
+      "buyhold_equity": 1.0526
     },
     {
       "date": "2026-09-14",
-      "predicted": 211.9199,
+      "predicted": 211.5315,
       "actual": 212.17,
-      "strategy_equity": 1.1531,
-      "buyhold_equity": 1.0169
+      "strategy_equity": 1.0759,
+      "buyhold_equity": 1.0586
     },
     {
       "date": "2026-09-15",
-      "predicted": 213.0346,
+      "predicted": 213.8231,
       "actual": 213.9,
-      "strategy_equity": 1.1625,
-      "buyhold_equity": 1.0252
+      "strategy_equity": 1.0847,
+      "buyhold_equity": 1.0673
     },
     {
       "date": "2026-09-16",
-      "predicted": 214.4445,
+      "predicted": 216.1512,
       "actual": 219.34,
-      "strategy_equity": 1.192,
-      "buyhold_equity": 1.0513
+      "strategy_equity": 1.1123,
+      "buyhold_equity": 1.0944
     },
     {
       "date": "2026-09-17",
-      "predicted": 216.6815,
+      "predicted": 218.4995,
       "actual": 222.27,
-      "strategy_equity": 1.192,
-      "buyhold_equity": 1.0653
+      "strategy_equity": 1.1123,
+      "buyhold_equity": 1.109
     },
     {
       "date": "2026-09-18",
-      "predicted": 223.5082,
+      "predicted": 223.787,
       "actual": 227.38,
-      "strategy_equity": 1.2194,
-      "buyhold_equity": 1.0898
+      "strategy_equity": 1.1379,
+      "buyhold_equity": 1.1345
     },
     {
       "date": "2026-09-21",
-      "predicted": 230.2974,
+      "predicted": 230.2565,
       "actual": 228.87,
-      "strategy_equity": 1.2274,
-      "buyhold_equity": 1.097
+      "strategy_equity": 1.1453,
+      "buyhold_equity": 1.142
     },
     {
       "date": "2026-09-22",
-      "predicted": 229.2706,
+      "predicted": 229.8004,
       "actual": 225.51,
-      "strategy_equity": 1.2094,
-      "buyhold_equity": 1.0809
+      "strategy_equity": 1.1285,
+      "buyhold_equity": 1.1252
     },
     {
       "date": "2026-09-23",
-      "predicted": 226.3313,
+      "predicted": 226.4338,
       "actual": 224.58,
-      "strategy_equity": 1.2044,
-      "buyhold_equity": 1.0764
+      "strategy_equity": 1.1239,
+      "buyhold_equity": 1.1205
     },
     {
       "date": "2026-09-24",
-      "predicted": 225.9079,
+      "predicted": 226.3447,
       "actual": 225.07,
-      "strategy_equity": 1.2071,
-      "buyhold_equity": 1.0787
+      "strategy_equity": 1.1263,
+      "buyhold_equity": 1.123
     },
     {
       "date": "2026-09-25",
-      "predicted": 226.0392,
+      "predicted": 225.8515,
       "actual": 228.86,
-      "strategy_equity": 1.2274,
-      "buyhold_equity": 1.0969
+      "strategy_equity": 1.1453,
+      "buyhold_equity": 1.1419
     },
     {
       "date": "2026-09-28",
-      "predicted": 227.8278,
+      "predicted": 226.672,
       "actual": 227.21,
-      "strategy_equity": 1.2274,
-      "buyhold_equity": 1.089
+      "strategy_equity": 1.1453,
+      "buyhold_equity": 1.1337
     },
     {
       "date": "2026-09-29",
-      "predicted": 228.5675,
+      "predicted": 228.8019,
       "actual": 228.38,
-      "strategy_equity": 1.2337,
-      "buyhold_equity": 1.0946
+      "strategy_equity": 1.1512,
+      "buyhold_equity": 1.1395
     },
     {
       "date": "2026-09-30",
-      "predicted": 228.0149,
+      "predicted": 228.0967,
       "actual": 230.86,
-      "strategy_equity": 1.2337,
-      "buyhold_equity": 1.1065
+      "strategy_equity": 1.1512,
+      "buyhold_equity": 1.1519
     },
     {
       "date": "2026-10-01",
-      "predicted": 228.9631,
+      "predicted": 228.5046,
       "actual": 233.95,
-      "strategy_equity": 1.2337,
-      "buyhold_equity": 1.1213
+      "strategy_equity": 1.1512,
+      "buyhold_equity": 1.1673
     },
     {
       "date": "2026-10-02",
-      "predicted": 232.3939,
+      "predicted": 232.9078,
       "actual": 238.9,
-      "strategy_equity": 1.2337,
-      "buyhold_equity": 1.145
+      "strategy_equity": 1.1512,
+      "buyhold_equity": 1.192
     },
     {
       "date": "2026-10-05",
-      "predicted": 241.5702,
+      "predicted": 241.8314,
       "actual": 239.24,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.1467
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.1937
     },
     {
       "date": "2026-10-06",
-      "predicted": 237.855,
+      "predicted": 237.8769,
       "actual": 237.47,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.1382
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.1849
     },
     {
       "date": "2026-10-07",
-      "predicted": 231.848,
+      "predicted": 232.0531,
       "actual": 230.48,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.1047
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.15
     },
     {
       "date": "2026-10-08",
-      "predicted": 227.7397,
+      "predicted": 228.3723,
       "actual": 229.28,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.0989
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.144
     },
     {
       "date": "2026-10-09",
-      "predicted": 228.3534,
+      "predicted": 229.203,
       "actual": 226.32,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.0847
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.1292
     },
     {
       "date": "2026-10-12",
-      "predicted": 225.3916,
+      "predicted": 224.9786,
       "actual": 228.52,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.0953
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.1402
     },
     {
       "date": "2026-10-13",
-      "predicted": 224.3652,
+      "predicted": 223.8558,
       "actual": 221.3,
-      "strategy_equity": 1.2355,
-      "buyhold_equity": 1.0607
+      "strategy_equity": 1.1528,
+      "buyhold_equity": 1.1042
     },
     {
       "date": "2026-10-14",
-      "predicted": 224.7534,
+      "predicted": 224.645,
       "actual": 217.23,
-      "strategy_equity": 1.2127,
-      "buyhold_equity": 1.0412
+      "strategy_equity": 1.1316,
+      "buyhold_equity": 1.0839
     },
     {
       "date": "2026-10-15",
-      "predicted": 222.1542,
+      "predicted": 221.7539,
       "actual": 214.13,
-      "strategy_equity": 1.1954,
-      "buyhold_equity": 1.0263
+      "strategy_equity": 1.1155,
+      "buyhold_equity": 1.0684
     },
     {
       "date": "2026-10-16",
-      "predicted": 220.5306,
+      "predicted": 220.4861,
       "actual": 217.09,
-      "strategy_equity": 1.212,
-      "buyhold_equity": 1.0405
+      "strategy_equity": 1.1309,
+      "buyhold_equity": 1.0832
     },
     {
       "date": "2026-10-19",
-      "predicted": 222.1005,
+      "predicted": 220.8559,
       "actual": 216.47,
-      "strategy_equity": 1.2085,
-      "buyhold_equity": 1.0375
+      "strategy_equity": 1.1277,
+      "buyhold_equity": 1.0801
     },
     {
       "date": "2026-10-20",
-      "predicted": 215.3966,
+      "predicted": 216.0766,
       "actual": 221.97,
-      "strategy_equity": 1.2085,
-      "buyhold_equity": 1.0639
+      "strategy_equity": 1.1277,
+      "buyhold_equity": 1.1075
     },
     {
       "date": "2026-10-21",
-      "predicted": 224.7388,
+      "predicted": 225.163,
       "actual": 212.21,
-      "strategy_equity": 1.1554,
-      "buyhold_equity": 1.0171
+      "strategy_equity": 1.0781,
+      "buyhold_equity": 1.0588
     },
     {
       "date": "2026-10-22",
-      "predicted": 212.577,
+      "predicted": 212.4502,
       "actual": 210.96,
-      "strategy_equity": 1.1486,
-      "buyhold_equity": 1.0111
+      "strategy_equity": 1.0717,
+      "buyhold_equity": 1.0526
     },
     {
       "date": "2026-10-23",
-      "predicted": 208.9529,
+      "predicted": 210.097,
       "actual": 216.0,
-      "strategy_equity": 1.1486,
-      "buyhold_equity": 1.0353
+      "strategy_equity": 1.0717,
+      "buyhold_equity": 1.0777
     },
     {
       "date": "2026-10-26",
-      "predicted": 216.0335,
+      "predicted": 216.1797,
       "actual": 217.94,
-      "strategy_equity": 1.1589,
-      "buyhold_equity": 1.0446
+      "strategy_equity": 1.0813,
+      "buyhold_equity": 1.0874
     },
     {
       "date": "2026-10-27",
-      "predicted": 220.1746,
+      "predicted": 219.7083,
       "actual": 215.38,
-      "strategy_equity": 1.1453,
-      "buyhold_equity": 1.0323
+      "strategy_equity": 1.0686,
+      "buyhold_equity": 1.0746
     },
     {
       "date": "2026-10-28",
-      "predicted": 217.4256,
+      "predicted": 217.0559,
       "actual": 213.66,
-      "strategy_equity": 1.1361,
-      "buyhold_equity": 1.0241
+      "strategy_equity": 1.0601,
+      "buyhold_equity": 1.0661
     },
     {
       "date": "2026-10-29",
-      "predicted": 213.3265,
+      "predicted": 212.8865,
       "actual": 204.64,
-      "strategy_equity": 1.1361,
-      "buyhold_equity": 0.9808
+      "strategy_equity": 1.0601,
+      "buyhold_equity": 1.0211
     },
     {
       "date": "2026-10-30",
-      "predicted": 208.5074,
+      "predicted": 207.9171,
       "actual": 202.06,
-      "strategy_equity": 1.1218,
-      "buyhold_equity": 0.9685
+      "strategy_equity": 1.0467,
+      "buyhold_equity": 1.0082
     },
     {
       "date": "2026-11-02",
-      "predicted": 204.1885,
+      "predicted": 202.694,
       "actual": 206.69,
-      "strategy_equity": 1.1475,
-      "buyhold_equity": 0.9907
+      "strategy_equity": 1.0707,
+      "buyhold_equity": 1.0313
     },
     {
       "date": "2026-11-03",
-      "predicted": 208.989,
+      "predicted": 209.694,
       "actual": 200.13,
-      "strategy_equity": 1.1111,
-      "buyhold_equity": 0.9592
+      "strategy_equity": 1.0367,
+      "buyhold_equity": 0.9986
     },
     {
       "date": "2026-11-04",
-      "predicted": 207.2855,
+      "predicted": 206.0716,
       "actual": 181.6,
-      "strategy_equity": 1.0082,
-      "buyhold_equity": 0.8704
+      "strategy_equity": 0.9408,
+      "buyhold_equity": 0.9061
     },
     {
       "date": "2026-11-05",
-      "predicted": 191.0795,
+      "predicted": 189.7168,
       "actual": 186.64,
-      "strategy_equity": 1.0362,
-      "buyhold_equity": 0.8946
+      "strategy_equity": 0.9669,
+      "buyhold_equity": 0.9312
     },
     {
       "date": "2026-11-06",
-      "predicted": 195.0788,
+      "predicted": 195.6641,
       "actual": 178.67,
-      "strategy_equity": 0.9919,
-      "buyhold_equity": 0.8564
+      "strategy_equity": 0.9256,
+      "buyhold_equity": 0.8915
     },
     {
       "date": "2026-11-09",
-      "predicted": 193.9673,
+      "predicted": 193.6829,
       "actual": 168.89,
-      "strategy_equity": 0.9376,
-      "buyhold_equity": 0.8095
+      "strategy_equity": 0.8749,
+      "buyhold_equity": 0.8427
     },
     {
       "date": "2026-11-10",
-      "predicted": 186.7296,
+      "predicted": 186.049,
       "actual": 173.73,
-      "strategy_equity": 0.9645,
-      "buyhold_equity": 0.8327
+      "strategy_equity": 0.9,
+      "buyhold_equity": 0.8668
     },
     {
       "date": "2026-11-11",
-      "predicted": 186.0689,
+      "predicted": 186.6746,
       "actual": 166.19,
-      "strategy_equity": 0.9226,
-      "buyhold_equity": 0.7965
+      "strategy_equity": 0.8609,
+      "buyhold_equity": 0.8292
     },
     {
       "date": "2026-11-12",
-      "predicted": 184.5024,
+      "predicted": 184.8457,
       "actual": 162.85,
-      "strategy_equity": 0.9041,
-      "buyhold_equity": 0.7805
+      "strategy_equity": 0.8436,
+      "buyhold_equity": 0.8125
     },
     {
       "date": "2026-11-13",
-      "predicted": 182.4979,
+      "predicted": 182.5146,
       "actual": 156.14,
-      "strategy_equity": 0.8669,
-      "buyhold_equity": 0.7484
+      "strategy_equity": 0.8089,
+      "buyhold_equity": 0.7791
     },
     {
       "date": "2026-11-16",
-      "predicted": 170.1518,
+      "predicted": 170.7451,
       "actual": 155.46,
-      "strategy_equity": 0.8631,
-      "buyhold_equity": 0.7451
+      "strategy_equity": 0.8053,
+      "buyhold_equity": 0.7757
     },
     {
       "date": "2026-11-17",
-      "predicted": 170.1897,
+      "predicted": 170.6608,
       "actual": 150.96,
-      "strategy_equity": 0.8381,
-      "buyhold_equity": 0.7235
+      "strategy_equity": 0.782,
+      "buyhold_equity": 0.7532
     },
     {
       "date": "2026-11-18",
-      "predicted": 167.9721,
+      "predicted": 166.4167,
       "actual": 145.98,
-      "strategy_equity": 0.8104,
-      "buyhold_equity": 0.6997
+      "strategy_equity": 0.7562,
+      "buyhold_equity": 0.7284
     },
     {
       "date": "2026-11-19",
-      "predicted": 159.4808,
+      "predicted": 159.657,
       "actual": 125.53,
-      "strategy_equity": 0.6969,
-      "buyhold_equity": 0.6017
+      "strategy_equity": 0.6503,
+      "buyhold_equity": 0.6263
     },
     {
       "date": "2026-11-20",
-      "predicted": 134.9139,
+      "predicted": 136.0285,
       "actual": 165.05,
-      "strategy_equity": 0.9163,
-      "buyhold_equity": 0.7911
+      "strategy_equity": 0.855,
+      "buyhold_equity": 0.8235
     },
     {
       "date": "2026-11-23",
-      "predicted": 171.8432,
+      "predicted": 171.5789,
       "actual": 155.38,
-      "strategy_equity": 0.8626,
-      "buyhold_equity": 0.7447
+      "strategy_equity": 0.8049,
+      "buyhold_equity": 0.7753
     },
     {
       "date": "2026-11-24",
-      "predicted": 167.2838,
+      "predicted": 167.7642,
       "actual": 149.3,
-      "strategy_equity": 0.8289,
-      "buyhold_equity": 0.7156
+      "strategy_equity": 0.7734,
+      "buyhold_equity": 0.7449
     },
     {
       "date": "2026-11-25",
-      "predicted": 158.2835,
+      "predicted": 158.0478,
       "actual": 150.49,
-      "strategy_equity": 0.8355,
-      "buyhold_equity": 0.7213
+      "strategy_equity": 0.7796,
+      "buyhold_equity": 0.7509
+    },
+    {
+      "date": "2026-11-27",
+      "predicted": 157.967,
+      "actual": 152.55,
+      "strategy_equity": 0.7903,
+      "buyhold_equity": 0.7612
+    },
+    {
+      "date": "2026-11-30",
+      "predicted": 165.1277,
+      "actual": 156.67,
+      "strategy_equity": 0.8116,
+      "buyhold_equity": 0.7817
     }
   ]
 }
