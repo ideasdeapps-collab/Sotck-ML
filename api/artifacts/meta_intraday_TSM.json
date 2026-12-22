@@ -4,9 +4,9 @@
   "interval_min": 15,
   "bars_per_session": 26,
   "clamp_k": 3.0,
-  "sigma_15m": 0.002762,
-  "trained_at": "2026-12-16T20:30:08.162794Z",
-  "n_samples": 1300,
+  "sigma_15m": 0.00274,
+  "trained_at": "2026-12-22T18:11:26.038179Z",
+  "n_samples": 1320,
   "feature_cols": [
     "tod_sin",
     "tod_cos",
@@ -22,8 +22,8 @@
     "ret_lag_4"
   ],
   "metrics": {
-    "mae": 0.0014318117914646291,
-    "r2": -0.11681632581553592,
-    "directional_accuracy": 0.48846153846153845
+    "mae": 0.0014249049380678528,
+    "r2": -0.09515705181910206,
+    "directional_accuracy": 0.5151515151515151
   }
 }
