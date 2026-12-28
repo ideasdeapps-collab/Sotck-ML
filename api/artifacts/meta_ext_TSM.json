@@ -1,11 +1,11 @@
 {
   "ticker": "TSM",
   "model": "XGBoost-extended (RTH+AH+PM)",
-  "trained_at": "2026-12-25T17:55:54.556561Z",
+  "trained_at": "2026-12-28T21:46:00.941739Z",
   "last_close": 349.83,
   "last_date": "2026-12-23",
-  "mu_daily": 0.0009475289452708522,
-  "sigma_daily": 0.028036931901574143,
+  "mu_daily": 0.0011492016337654707,
+  "sigma_daily": 0.02724813400202475,
   "feature_cols": [
     "sma_ratio_5",
     "sma_ratio_10",
@@ -24,11 +24,11 @@
     "ah_pm_align",
     "ext_range"
   ],
-  "ext_importance": 0.4646,
+  "ext_importance": 0.4502,
   "metrics": {
-    "mae": 0.024698917083907184,
-    "r2": -0.19230345281755867,
-    "directional_accuracy": 0.5360824742268041
+    "mae": 0.025271118883396337,
+    "r2": -0.23726128234808574,
+    "directional_accuracy": 0.5416666666666666
   },
   "last_ext_features": {
     "ah_return": 0.00017280110635702,

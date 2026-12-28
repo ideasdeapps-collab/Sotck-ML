@@ -1,11 +1,11 @@
 {
   "ticker": "AVGO",
   "model": "XGBoost-extended (RTH+AH+PM)",
-  "trained_at": "2026-12-25T17:58:07.196527Z",
+  "trained_at": "2026-12-28T21:49:12.497234Z",
   "last_close": 399.36,
   "last_date": "2026-12-23",
-  "mu_daily": 0.0010206108957190431,
-  "sigma_daily": 0.03305711047429274,
+  "mu_daily": 0.001369288563642873,
+  "sigma_daily": 0.03193746966984415,
   "feature_cols": [
     "sma_ratio_5",
     "sma_ratio_10",
@@ -24,11 +24,11 @@
     "ah_pm_align",
     "ext_range"
   ],
-  "ext_importance": 0.4973,
+  "ext_importance": 0.5111,
   "metrics": {
-    "mae": 0.02633519292879778,
-    "r2": -0.06696045862672717,
-    "directional_accuracy": 0.5257731958762887
+    "mae": 0.025325995022737025,
+    "r2": 0.003179365372465659,
+    "directional_accuracy": 0.5625
   },
   "last_ext_features": {
     "ah_return": 0.003048354212930403,

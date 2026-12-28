@@ -1,11 +1,11 @@
 {
   "ticker": "AMAT",
   "model": "XGBoost-extended (RTH+AH+PM)",
-  "trained_at": "2026-12-25T18:01:03.720443Z",
+  "trained_at": "2026-12-28T21:58:47.149510Z",
   "last_close": 302.25,
   "last_date": "2026-12-23",
-  "mu_daily": 0.0010017849655161878,
-  "sigma_daily": 0.0372635946617631,
+  "mu_daily": 0.0011666603823116233,
+  "sigma_daily": 0.03720846608080752,
   "feature_cols": [
     "sma_ratio_5",
     "sma_ratio_10",
@@ -24,11 +24,11 @@
     "ah_pm_align",
     "ext_range"
   ],
-  "ext_importance": 0.4495,
+  "ext_importance": 0.4293,
   "metrics": {
-    "mae": 0.0351848772548505,
-    "r2": -0.12961175277634696,
-    "directional_accuracy": 0.5154639175257731
+    "mae": 0.03590392372403676,
+    "r2": -0.1862789903197084,
+    "directional_accuracy": 0.5208333333333334
   },
   "last_ext_features": {
     "ah_return": 0.0025190678097989526,
