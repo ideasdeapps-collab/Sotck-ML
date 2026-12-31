@@ -1,11 +1,11 @@
 {
   "ticker": "AMAT",
   "model": "XGBoost-extended (RTH+AH+PM)",
-  "trained_at": "2026-12-29T19:11:11.096182Z",
-  "last_close": 296.6,
-  "last_date": "2026-12-24",
-  "mu_daily": 0.0011249172152837446,
-  "sigma_daily": 0.03718085542752672,
+  "trained_at": "2026-12-31T18:51:58.779686Z",
+  "last_close": 298.03,
+  "last_date": "2026-12-29",
+  "mu_daily": 0.001103435358305382,
+  "sigma_daily": 0.03716509767243788,
   "feature_cols": [
     "sma_ratio_5",
     "sma_ratio_10",
@@ -24,19 +24,19 @@
     "ah_pm_align",
     "ext_range"
   ],
-  "ext_importance": 0.435,
+  "ext_importance": 0.4449,
   "metrics": {
-    "mae": 0.03527357970673547,
-    "r2": -0.16249358183236562,
-    "directional_accuracy": 0.5416666666666666
+    "mae": 0.03482999904079326,
+    "r2": -0.14358641098253044,
+    "directional_accuracy": 0.5360824742268041
   },
   "last_ext_features": {
-    "ah_return": -0.003712424297552087,
-    "ah_volume_ratio": 0.031496186496257864,
-    "pm_return": -0.0026194083181160805,
-    "pm_volume_ratio": 0.00789847429966055,
-    "overnight_gap": -0.0034799935691636197,
-    "ah_pm_align": 1.0,
-    "ext_range": 0.01316790736145581
+    "ah_return": 0.0036776819543088736,
+    "ah_volume_ratio": 0.018805159896947112,
+    "pm_return": -0.022062515263617234,
+    "pm_volume_ratio": 0.01686247674910679,
+    "overnight_gap": -0.016518336377628767,
+    "ah_pm_align": -1.0,
+    "ext_range": 0.02215277320876367
   }
 }
